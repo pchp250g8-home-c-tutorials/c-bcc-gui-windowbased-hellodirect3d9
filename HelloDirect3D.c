@@ -226,6 +226,8 @@ BOOL InitializeDirect3D()
     HRESULT hr;
     ZeroMemory(&d3dpp, sizeof(d3dpp));
     ZeroMemory(&d3ddm, sizeof(d3ddm));
+    ZeroMemory(&m_d3d9, sizeof(m_d3d9));
+    ZeroMemory(&m_d3d_Device, sizeof(m_d3d_Device));
     m_d3d9 = Direct3DCreate9(D3D_SDK_VERSION);
     if (m_d3d9 == NULL) return FALSE;
     hr = m_d3d9->lpVtbl->GetAdapterDisplayMode(m_d3d9, 0, &d3ddm);
