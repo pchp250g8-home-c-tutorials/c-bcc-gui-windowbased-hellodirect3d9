@@ -3,7 +3,7 @@
 #include "resource.h"
 
 #include <d3d9.h>
-#include <d3dx9.h>
+#include <include/d3dx9.h>
 
 #if defined _DEBUG
 #pragma comment(lib,"d3d9.lib")
